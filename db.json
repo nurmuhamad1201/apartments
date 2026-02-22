@@ -1,0 +1,49 @@
+{
+  "apartments": [
+    {
+      "id": "1",
+      "title": "Cozy Studio in City Center",
+      "price": 75000,
+      "rooms": 1,
+      "area": 35,
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+      "description": "Beautiful studio apartment in the heart of the city. Recently renovated with modern furniture and appliances."
+    },
+    {
+      "id": "2",
+      "title": "Spacious 2-Room Apartment",
+      "price": 120000,
+      "rooms": 2,
+      "area": 65,
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+      "description": "Bright and spacious apartment with a large living room and separate bedroom. Perfect for a small family."
+    },
+    {
+      "id": "3",
+      "title": "Luxury 3-Room Penthouse",
+      "price": 250000,
+      "rooms": 3,
+      "area": 95,
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+      "description": "Stunning penthouse with panoramic views. High-end finishes, smart home system, and private terrace."
+    },
+    {
+      "id": "4",
+      "title": "Modern Studio with Balcony",
+      "price": 85000,
+      "rooms": 1,
+      "area": 42,
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+      "description": "Modern studio with a cozy balcony. Close to public transport and supermarkets."
+    },
+    {
+      "id": "5",
+      "title": "Family 2-Room Apartment",
+      "price": 95000,
+      "rooms": 2,
+      "area": 58,
+      "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+      "description": "Warm and welcoming apartment in a quiet neighborhood. Includes a fully equipped kitchen."
+    }
+  ]
+}
