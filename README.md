@@ -4,7 +4,7 @@ Next.js app for browsing apartments with filters.
 
 ### Installation
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/nurmuhamad1201/apartments.git
 cd apartments
 npm install
 ```
